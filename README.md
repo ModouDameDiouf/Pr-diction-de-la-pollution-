@@ -78,5 +78,3 @@ Construction et entraînement des modèles AR, MA, ARMA, ARIMA et SARIMA.
 Comparaison des performances des modèles et analyse des résidus.
 #### Phase 7 - Sélection du modèle
 Sélection du modèle présentant les meilleures performances prédictives.
-├── README.md
-└── requirements.txt
